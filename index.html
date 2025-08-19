@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- seo -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Modern responsive blog featuring the latest articles on technology, design, and development. Stay updated with our expert insights and tutorials.">
+    <meta name="keywords" content="blog, technology, web development, design, tutorials, articles">
+    <meta name="author" content="Modern Blog">
+    <meta name="robots" content="index, follow">
+
+    <!-- og -->
+    <meta property="og:title" content="Modern Blog - Latest Tech Articles & Tutorials">
+    <meta property="og:description"
+        content="Discover the latest in technology, web development, and design through our expert articles and tutorials.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://modernblog.com">
+    <meta property="og:image" content="/placeholder.svg?height=630&width=1200">
+
+    <!-- twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Modern Blog - Latest Tech Articles & Tutorials">
+    <meta name="twitter:description"
+        content="Discover the latest in technology, web development, and design through our expert articles and tutorials.">
+    <meta name="twitter:image" content="/placeholder.svg?height=630&width=1200">
+
+    <title>Modern Blog - Latest Tech Articles & Tutorials</title>
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- favicon/theme -->
+    <link rel="icon" type="image/svg+xml" href="/placeholder.svg?height=32&width=32">
+    <meta name="theme-color" content="#15803d">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- skip-link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1 class="logo">
+                    <a href="#" aria-label="Modern Blog Home">ModernBlog</a>
+                </h1>
+            </div>
+
+            <!-- mobile-menu -->
+            <button class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="#" role="menuitem" aria-current="page">Home</a></li>
+                <li role="none"><a href="#" role="menuitem">About</a></li>
+                <li role="none"><a href="#" role="menuitem">Blog</a></li>
+                <li role="none"><a href="#" role="menuitem">Contact</a></li>
+            </ul>
+
+            <!-- Added dark mode toggle button -->
+            <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- main -->
+    <main id="main-content" class="main-container" role="main">
+        <div class="content-wrapper">
+            <!-- posts -->
+            <section class="blog-posts" aria-label="Blog posts">
+                <header class="section-header">
+                    <h2>Latest Articles</h2>
+                    <p class="section-description">Discover insights, tutorials, and the latest trends in technology and
+                        design.</p>
+                </header>
+
+                <div class="posts-grid" id="posts-container">
+                    <!-- post -->
+                    <article class="post-card" data-category="technology">
+                        <div class="post-image">
+                            <div class="skeleton-loader image-skeleton"></div>
+                            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&h=400&fit=crop&crop=entropy&auto=format&q=80"
+                                alt="Modern web development workspace with multiple monitors showing code and design tools"
+                                loading="lazy"
+                                onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=200&width=400'; this.style.opacity='1';">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Technology</span>
+                                <time datetime="2024-01-15" class="post-date">January 15, 2024</time>
+                            </div>
+                            <h3 class="post-title">The Future of Web Development: Trends to Watch in 2024</h3>
+                            <p class="post-excerpt">Explore the cutting-edge technologies and methodologies that are
+                                shaping the future of web development, from AI integration to advanced frameworks.</p>
+                            <div class="post-content-full" style="display: none;">
+                                <p>The web development landscape is evolving rapidly, with new technologies emerging
+                                    that promise to revolutionize how we build and interact with digital experiences.
+                                    From the integration of artificial intelligence to the rise of edge computing,
+                                    developers are witnessing unprecedented changes.</p>
+                                <p>Key trends include the adoption of WebAssembly for high-performance applications, the
+                                    growth of serverless architectures, and the increasing importance of accessibility
+                                    and inclusive design practices.</p>
+                            </div>
+                            <button class="read-more-btn" aria-expanded="false" aria-controls="post-content-1">Read
+                                More</button>
+                        </div>
+                    </article>
+
+                    <article class="post-card" data-category="design">
+                        <div class="post-image">
+                            <div class="skeleton-loader image-skeleton"></div>
+                            <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=800&h=400&fit=crop&crop=entropy&auto=format&q=80"
+                                alt="UI/UX design process showing sketches, wireframes, and design tools on a designer's desk"
+                                loading="lazy"
+                                onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=200&width=400'; this.style.opacity='1';">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Design</span>
+                                <time datetime="2024-01-12" class="post-date">January 12, 2024</time>
+                            </div>
+                            <h3 class="post-title">Mastering Modern UI/UX Design Principles</h3>
+                            <p class="post-excerpt">Learn the essential principles of contemporary user interface and
+                                user experience design that create engaging and intuitive digital products.</p>
+                            <div class="post-content-full" style="display: none;">
+                                <p>Modern UI/UX design goes beyond aesthetics to create meaningful interactions that
+                                    solve real user problems. Understanding user psychology, accessibility principles,
+                                    and design systems is crucial for creating successful digital products.</p>
+                                <p>This comprehensive guide covers everything from color theory and typography to user
+                                    research methodologies and prototyping techniques that professional designers use
+                                    daily.</p>
+                            </div>
+                            <button class="read-more-btn" aria-expanded="false" aria-controls="post-content-2">Read
+                                More</button>
+                        </div>
+                    </article>
+
+                    <article class="post-card" data-category="tutorial">
+                        <div class="post-image">
+                            <div class="skeleton-loader image-skeleton"></div>
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&h=400&fit=crop&crop=entropy&auto=format&q=80"
+                                alt="JavaScript code displayed on a computer screen with a coffee cup and notebook nearby"
+                                loading="lazy"
+                                onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=200&width=400'; this.style.opacity='1';">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Tutorial</span>
+                                <time datetime="2024-01-10" class="post-date">January 10, 2024</time>
+                            </div>
+                            <h3 class="post-title">Building Responsive Layouts with CSS Grid and Flexbox</h3>
+                            <p class="post-excerpt">A comprehensive tutorial on creating flexible, responsive layouts
+                                using modern CSS techniques that work across all devices and screen sizes.</p>
+                            <div class="post-content-full" style="display: none;">
+                                <p>CSS Grid and Flexbox are powerful layout systems that have revolutionized how we
+                                    approach responsive web design. This tutorial provides practical examples and best
+                                    practices for implementing these technologies.</p>
+                                <p>You'll learn when to use Grid versus Flexbox, how to create complex layouts with
+                                    minimal code, and techniques for ensuring your designs work seamlessly across
+                                    different devices and browsers.</p>
+                            </div>
+                            <button class="read-more-btn" aria-expanded="false" aria-controls="post-content-3">Read
+                                More</button>
+                        </div>
+                    </article>
+
+                    <!-- extra-posts -->
+                    <article class="post-card" data-category="productivity">
+                        <div class="post-image">
+                            <div class="skeleton-loader image-skeleton"></div>
+                            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&h=400&fit=crop&crop=entropy&auto=format&q=80"
+                                alt="Organized workspace with laptop, notebook, and productivity tools arranged neatly on a wooden desk"
+                                loading="lazy"
+                                onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=200&width=400'; this.style.opacity='1';">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Productivity</span>
+                                <time datetime="2024-01-08" class="post-date">January 8, 2024</time>
+                            </div>
+                            <h3 class="post-title">10 Essential Tools for Developer Productivity</h3>
+                            <p class="post-excerpt">Discover the must-have tools and techniques that can significantly
+                                boost your development workflow and help you write better code faster.</p>
+                            <div class="post-content-full" style="display: none;">
+                                <p>Productivity in software development isn't just about writing code faster—it's about
+                                    writing better code more efficiently. The right tools can make a significant
+                                    difference in your daily workflow, from code editors and version control to
+                                    automation and debugging.</p>
+                                <p>This guide covers essential tools including advanced IDE features, command-line
+                                    utilities, browser extensions, and productivity methodologies that successful
+                                    developers use to maximize their output while maintaining code quality.</p>
+                            </div>
+                            <button class="read-more-btn" aria-expanded="false" aria-controls="post-content-4">Read
+                                More</button>
+                        </div>
+                    </article>
+
+                    <article class="post-card" data-category="technology">
+                        <div class="post-image">
+                            <div class="skeleton-loader image-skeleton"></div>
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=400&fit=crop&crop=entropy&auto=format&q=80"
+                                alt="Futuristic AI and machine learning visualization with neural networks and data flowing on digital screens"
+                                loading="lazy"
+                                onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=200&width=400'; this.style.opacity='1';">
+                        </div>
+                        <div class="post-content">
+                            <div class="post-meta">
+                                <span class="post-category">Technology</span>
+                                <time datetime="2024-01-05" class="post-date">January 5, 2024</time>
+                            </div>
+                            <h3 class="post-title">AI Integration in Modern Web Applications</h3>
+                            <p class="post-excerpt">Explore how artificial intelligence is transforming web development,
+                                from chatbots and personalization to automated testing and code generation.</p>
+                            <div class="post-content-full" style="display: none;">
+                                <p>Artificial Intelligence is no longer a futuristic concept—it's actively reshaping how
+                                    we build and interact with web applications. From intelligent chatbots that provide
+                                    instant customer support to AI-powered personalization engines that adapt content in
+                                    real-time, the possibilities are endless.</p>
+                                <p>Learn about practical AI implementations, including natural language processing APIs,
+                                    machine learning models for user behavior prediction, and automated testing tools
+                                    that can significantly improve your development process and user experience.</p>
+                            </div>
+                            <button class="read-more-btn" aria-expanded="false" aria-controls="post-content-5">Read
+                                More</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- sidebar -->
+            <aside class="sidebar" role="complementary" aria-label="Blog sidebar">
+                <!-- search -->
+                <div class="sidebar-section">
+                    <h3>Search Articles</h3>
+                    <div class="search-container">
+                        <label for="search-input" class="sr-only">Search blog posts</label>
+                        <input type="search" id="search-input" class="search-input" placeholder="Search posts..."
+                            aria-describedby="search-help">
+                        <button class="search-btn" aria-label="Search posts">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </button>
+                        <div id="search-help" class="sr-only">Search through blog post titles and content</div>
+                    </div>
+                </div>
+
+                <!-- categories -->
+                <div class="sidebar-section">
+                    <h3>Categories</h3>
+                    <nav aria-label="Blog categories">
+                        <ul class="categories-list">
+                            <!-- Updated category counts to be dynamic placeholders that will be updated by JavaScript -->
+                            <li><a href="#" data-category="all" class="category-link active">All Posts <span
+                                        class="count"></span></a></li>
+                            <li><a href="#" data-category="technology" class="category-link">Technology <span
+                                        class="count"></span></a></li>
+                            <li><a href="#" data-category="design" class="category-link">Design <span
+                                        class="count"></span></a></li>
+                            <li><a href="#" data-category="tutorial" class="category-link">Tutorial <span
+                                        class="count"></span></a></li>
+                            <li><a href="#" data-category="productivity" class="category-link">Productivity <span
+                                        class="count"></span></a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- recent-posts -->
+                <div class="sidebar-section">
+                    <h3>Recent Posts</h3>
+                    <nav aria-label="Recent blog posts">
+                        <ul class="recent-posts">
+                            <li class="recent-post">
+                                <a href="#" class="recent-post-link">
+                                    <div class="recent-post-image">
+                                        <div class="skeleton-loader thumbnail-skeleton"></div>
+                                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=120&h=120&fit=crop&crop=entropy&auto=format&q=80"
+                                            alt="Thumbnail for web development trends article" loading="lazy"
+                                            onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                            onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=60&width=60'; this.style.opacity='1';">
+                                    </div>
+                                    <div class="recent-post-content">
+                                        <h4>The Future of Web Development</h4>
+                                        <time datetime="2024-01-15">Jan 15, 2024</time>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="recent-post">
+                                <a href="#" class="recent-post-link">
+                                    <div class="recent-post-image">
+                                        <div class="skeleton-loader thumbnail-skeleton"></div>
+                                        <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=120&h=120&fit=crop&crop=entropy&auto=format&q=80"
+                                            alt="Thumbnail for UI/UX design principles article" loading="lazy"
+                                            onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                            onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=60&width=60'; this.style.opacity='1';">
+                                    </div>
+                                    <div class="recent-post-content">
+                                        <h4>Mastering Modern UI/UX Design</h4>
+                                        <time datetime="2024-01-12">Jan 12, 2024</time>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="recent-post">
+                                <a href="#" class="recent-post-link">
+                                    <div class="recent-post-image">
+                                        <div class="skeleton-loader thumbnail-skeleton"></div>
+                                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=120&h=120&fit=crop&crop=entropy&auto=format&q=80"
+                                            alt="Thumbnail for CSS Grid and Flexbox tutorial" loading="lazy"
+                                            onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                            onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=60&width=60'; this.style.opacity='1';">
+                                    </div>
+                                    <div class="recent-post-content">
+                                        <h4>Building Responsive Layouts</h4>
+                                        <time datetime="2024-01-10">Jan 10, 2024</time>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="recent-post">
+                                <a href="#" class="recent-post-link">
+                                    <div class="recent-post-image">
+                                        <div class="skeleton-loader thumbnail-skeleton"></div>
+                                        <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=120&h=120&fit=crop&crop=entropy&auto=format&q=80"
+                                            alt="Thumbnail for developer productivity tools article" loading="lazy"
+                                            onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                            onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=60&width=60'; this.style.opacity='1';">
+                                    </div>
+                                    <div class="recent-post-content">
+                                        <h4>10 Essential Tools for Developer Productivity</h4>
+                                        <time datetime="2024-01-08">Jan 8, 2024</time>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="recent-post">
+                                <a href="#" class="recent-post-link">
+                                    <div class="recent-post-image">
+                                        <div class="skeleton-loader thumbnail-skeleton"></div>
+                                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=120&h=120&fit=crop&crop=entropy&auto=format&q=80"
+                                            alt="Thumbnail for AI integration in web applications article"
+                                            loading="lazy"
+                                            onload="this.previousElementSibling.style.display='none'; this.style.opacity='1';"
+                                            onerror="this.previousElementSibling.style.display='none'; this.src='/placeholder.svg?height=60&width=60'; this.style.opacity='1';">
+                                    </div>
+                                    <div class="recent-post-content">
+                                        <h4>AI Integration in Modern Web Applications</h4>
+                                        <time datetime="2024-01-05">Jan 5, 2024</time>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2024 ModernBlog. All rights reserved. Built with accessibility and performance in mind.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
