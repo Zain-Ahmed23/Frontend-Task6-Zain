@@ -60,7 +60,7 @@ A modern, fully responsive blog website built with HTML, CSS, and JavaScript fea
 
 1. **Clone the repository**
    \`\`\`bash
-   git clone https://github.com/yourusername/responsive-blog.git
+   git clone **repo-url**
    cd responsive-blog
    \`\`\`
 
